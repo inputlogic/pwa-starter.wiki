@@ -1,0 +1,1 @@
+https://addyosmani.com/blog/script-priorities/
