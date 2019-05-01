@@ -47,6 +47,23 @@ You may also need to add your 3rd party library to the `cjs` plugin config. For 
 'node_modules/react-responsive/**'
 ```
 
+Now, your `cjs` config should look something like this:
+
+```javascript
+    cjs({
+      exclude: [
+        'node_modules/process-es6/**'
+      ],
+      include: [
+        'node_modules/preact/**',
+        'node_modules/preact-portal/**',
+        'node_modules/prop-types/**',
+        'node_modules/atom/**',
+        'node_modules/react-responsive/**'
+      ]
+    }),
+```
+
 ### Success!
 
 From here, you should be able to use the 3rd party library:
