@@ -7,11 +7,12 @@ If you have questions about anything related to **PWA-Starter**, feel free to op
 ### Contents
 
 - [Setup](#setup)
-- [Folder Structure](#folder-structure)
+- [Apps](#apps)
 - [Routing](#routing)
-- [Fetching Data](#fetching-data)
-- [CSS Styling](#css-styling)
-- [Deploying](#deploying)
+- [State Management](#state-management)
+- [Data Fetching](#data-fetching)
+- [CSS Styles](#css-styles)
+- [Deployment](#deploying)
 - [Cookbook](#cookbook)
 
 ## Setup
@@ -31,6 +32,17 @@ npm start
 Visit `http://localhost:5000` to view your application.
 
 
-## Folder Structure
+## Apps
 
 The folder structure of **PWA-Starter** is pretty straightforward. The major structural concept to understand is the `apps/` folders.
+
+- `src/`
+  - `consts.js` constant values that will not change during the lifecycle of your app
+  - `index.js` the starting point of your app
+  - `routes.js` define all of your app routes as well as any API routes
+- `src/apps/` Break out your application logic into separate apps, à la Django. More details below.
+- `src/assets/` Static assets, such as html, images, fonts, etc.
+- `src/elements/` General purpose React Components that are not coupled to an _app_
+- `src/store/` Files related to setting up the global store. More details below.
+- `src/styles/` General styles setup. More details on styling below.
+- `src/util/` Little helper functions.
