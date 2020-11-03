@@ -77,3 +77,11 @@ export function MarketingApp () {
 The Component exported by your app should include a `<Router />` instance with the local routes object passed in.
 
 ## Routing
+
+Routing is based on the [`@app-elements/router`](https://www.npmjs.com/package/@app-elements/router). Routes are _statically_ defined. That is, defined outside of the React render tree, which would by _dynamically_ defined.
+
+The details of routing are covered in the [Router docs](https://www.npmjs.com/package/@app-elements/router#usage).
+
+## State Management
+
+By default, **PWA-Starter** is setup with [atom](staydecent/atom), a Redux-inspired state library.
