@@ -53,4 +53,27 @@ This is where we organize project specific code into logical groupings. Each app
 
 Or, you could have screens, elements, modals folder. Or, you could keep it flat with some folders, like our `auth` app: https://github.com/inputlogic/pwa-starter/tree/master/src/apps/auth
 
-The **only** requirement for an _app_ is for the `index.js` file to export a Component to render and a `routes` object.
+The **only** requirement for an _app_ is for the `index.js` file to export a Component to render and a `routes` object. The [included `marketing` app](https://github.com/inputlogic/pwa-starter/blob/master/src/apps/marketing/index.js) is a good basic example.
+
+```javascript
+// More details on routing below
+export const routes = {
+  home: {
+    path: url('home'),
+    component: Home
+  }
+}
+
+export function MarketingApp () {
+  return (
+    <Fragment>
+      <Router routes={routes} />
+      <MarketingFooter />
+    </Fragment>
+  )
+}
+```
+
+The Component exported by your app should include a `<Router />` instance with the local routes object passed in.
+
+## Routing
