@@ -105,7 +105,7 @@ Routing is based on the [`@app-elements/router`](https://www.npmjs.com/package/@
 
 The details of the `<Router />` Component are covered in the [Router docs](https://www.npmjs.com/package/@app-elements/router#usage).
 
-In **PWA-Starter**, instead of referencing routes directly, like `blog-posts/archive/2013` we have a system for _Named Routes_. All route names are defined in the (`routes.js`)[src/routes.js] file. Then, to reference a named route, you use the [`url`](src/util/url.js) util function.
+In **PWA-Starter**, instead of referencing routes directly, like `blog-posts/archive/2013` we have a system for _Named Routes_. All route names are defined in the [`routes.js`](src/routes.js) file. Then, to reference a named route, you use the [`url`](src/util/url.js) util function.
 
 ```javascript
 const routes = {
