@@ -7,7 +7,7 @@ If you have questions about anything related to **PWA-Starter**, feel free to op
 ### Contents
 
 - [Setup](#setup)
-- [Apps](#apps)
+- [Folder Structure](#folder-structure)
 - [Routing](#routing)
 - [State Management](#state-management)
 - [Data Fetching](#data-fetching)
@@ -32,7 +32,7 @@ npm start
 Visit `http://localhost:5000` to view your application.
 
 
-## Apps
+## Folder Structure
 
 The folder structure of **PWA-Starter** is pretty straightforward. The major structural concept to understand is the `apps/` folders.
 
@@ -46,3 +46,11 @@ The folder structure of **PWA-Starter** is pretty straightforward. The major str
 - `src/store/` Files related to setting up the global store. More details below.
 - `src/styles/` General styles setup. More details on styling below.
 - `src/util/` Little helper functions.
+
+### The `apps/` Folder
+
+This is where we organize project specific code into logical groupings. Each app will need to export a Component and `{routes}` Object. Inside an _app_ folder you can manage your files how you like. For example, each _page_ could be it's own folder in the _app_ folder like our example `main` app: https://github.com/inputlogic/pwa-starter/tree/master/src/apps/main
+
+Or, you could have screens, elements, modals folder. Or, you could keep it flat with some folders, like our `auth` app: https://github.com/inputlogic/pwa-starter/tree/master/src/apps/auth
+
+The **only** requirement for an _app_ is for the `index.js` file to export a Component to render and a `routes` object.
